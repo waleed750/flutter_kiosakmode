@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file declares the device admin policies your app uses.
+  Referenced by the <meta-data> in AndroidManifest.xml.
+  Keep <uses-policies> empty for basic kiosk/lock task mode —
+  no special policies are required beyond Device Owner status.
+-->
+<device-admin>
+    <uses-policies>
+        <!-- No extra policies needed for Lock Task Mode kiosk -->
+    </uses-policies>
+</device-admin>

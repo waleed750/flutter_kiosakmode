@@ -381,4 +381,3 @@ Open the app, check that `isDeviceOwner()` returns `true`, then call:
 ```dart
 await KioskModeService.startKioskMode();
 ```
-# flutter_kiosakmode
